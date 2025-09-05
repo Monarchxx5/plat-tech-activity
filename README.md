@@ -1,1 +1,0 @@
-# plat-tech-activity
